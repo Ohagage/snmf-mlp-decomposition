@@ -3,7 +3,7 @@ PYTHONPATH=. python experiments/train/train.py \
     --ranks 50 \
     --max-iterations-per-layer 2000 \
     --patience 1500 \
-    --model-name gpt2-small \
+    --model-name google/gemma-2-2b \
     --factorization-mode mlp \
     --layers 0 \
     --data-path data/final_dataset_20_concepts.json \
@@ -23,7 +23,7 @@ PYTHONPATH=. python experiments/snmf_interp/generate_concept_context.py \
   --context-window 15 \
   --sparsity 0.01 \
   --seed 42 \
-  --model-name "gpt2-small" \
+  --model-name "google/gemma-2-2b" \
   --factor-mode mlp \
   --data-path data/final_dataset_20_concepts.json \
   --model-device mps \
@@ -58,7 +58,7 @@ PYTHONPATH=. python experiments/concept_detection/generate_sentences.py \
 
 PYTHONPATH=. python experiments/concept_detection/benchmark.py \
   --mode mlp \
-  --model-name "gpt2-small" \
+  --model-name "google/gemma-2-2b" \
   --layers 0 \
   --k-values 50 \
   --sparsity s0.1 \
